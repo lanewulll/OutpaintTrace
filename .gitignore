@@ -1,0 +1,34 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local datasets and model artifacts
+data/
+checkpoints/
+models/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.npz
+
+# Private documents and local OS/editor files
+*.doc
+*.docx
+*.pdf
+.DS_Store
+.idea/
+.vscode/
+
+# Generated or dataset-derived visual outputs
+exp/**/*.png
+样本.png
+
+# Generated experiment outputs that can be recreated
+data/**/images_compressed/
+data/**/masks_compressed/

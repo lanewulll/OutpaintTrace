@@ -1,0 +1,21 @@
+[project]
+name = "outpainttrace"
+version = "0.1.0"
+description = "Outpainting forensics prototype using handcrafted anomaly maps and a Transformer classifier/segmenter."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "torch",
+  "opencv-python",
+  "numpy",
+  "scikit-image",
+  "scikit-learn",
+  "matplotlib",
+  "tqdm",
+]
+
+[tool.outpainttrace]
+display-name = "OutpaintTrace"
+research-title = "面向 AI 扩图的取证方法设计与实现"
+default-input-size = 256
+default-feature-channels = 1
